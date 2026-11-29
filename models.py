@@ -9,7 +9,7 @@ class User(Base):
     hashedpassword=Column(String(300),nullable=False)
 
 class QueryLog(Base):
-    __tablename__="queires"
+    __tablename__="query_logs"
     id=Column(Integer,primary_key=True)
     user_id=Column(Integer,ForeignKey("users.id"),nullable=False)
     question=Column(String(500),nullable=False)
